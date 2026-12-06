@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI Trading от TDP Research: портфельные решения, историческая статистика, материалы для клиентов и партнёрская рекомендательная модель.">
+<meta name="theme-color" content="#0a1020">
+<title>AI Trading — торговые решения TDP Research</title>
+<style>
+:root{--bg:#0a1020;--panel:#111b2d;--panel2:#17253b;--line:#2a3c58;--txt:#f3f7fd;--muted:#adbbcf;--mint:#68dfcf;--blue:#8bb8ff;--gold:#e7c98b;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+header{position:sticky;top:0;z-index:30;background:#0a1020ed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.12em;line-height:1.1}.brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:.15em;margin-top:5px}.navlinks{display:flex;gap:19px;font-size:11px;color:var(--muted)}.navlinks a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:7px;font-size:11px;font-weight:850;letter-spacing:.05em;border:1px solid transparent;cursor:pointer}.primary{background:linear-gradient(100deg,var(--mint),var(--blue));color:#07121b}.outline{border-color:#435876;color:var(--txt);background:#ffffff05}.eyebrow{font-size:10px;color:var(--mint);font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+.hero{padding:84px 0 58px;background:radial-gradient(ellipse at 82% 8%,#2c568355,transparent 38%),radial-gradient(ellipse at 8% 90%,#188a7b2c,transparent 34%);border-bottom:1px solid var(--line)}.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}h1{font-size:clamp(39px,5.7vw,70px);line-height:1.04;letter-spacing:-.055em;margin:15px 0}.grad{background:linear-gradient(100deg,#fff,#a5c8ff 58%,#68dfcf);background-clip:text;color:transparent}.lead{font-size:17px;color:#c3cfdf;max-width:650px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.tiny{font-size:10px;color:#8191a8;margin-top:17px}
+.heroArt{min-height:330px;position:relative;display:grid;place-items:center;border:1px solid #354b69;border-radius:16px;overflow:hidden;background:linear-gradient(145deg,#1a2b44,#0d1728)}.heroArt:before,.heroArt:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #8bb8ff55;border-radius:50%}.heroArt:after{width:185px;height:185px;border-color:#68dfcf77}.orb{z-index:1;width:118px;height:118px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,#315b7c,#13263d 70%);border:1px solid #68dfcf99;color:#e2fff9;font-size:31px;font-weight:900;box-shadow:0 0 65px #68dfcf25}.artTag{position:absolute;background:#0b1526;border:1px solid #405573;border-radius:5px;padding:7px 10px;color:#cbd8e8;font-size:9px;letter-spacing:.08em}.t1{top:17%;left:7%}.t2{right:5%;top:32%}.t3{bottom:15%;left:12%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}.stat{padding:22px 18px;background:#101a2b;text-align:center}.stat strong{display:block;font-size:25px;color:var(--mint);line-height:1.2}.stat span{font-size:10px;color:var(--muted)}
+section{padding:78px 0}.alt{background:#0e1728;border-block:1px solid var(--line)}.head{max-width:780px;margin-bottom:32px}h2{font-size:clamp(29px,3.8vw,44px);line-height:1.12;letter-spacing:-.04em;margin:10px 0 13px}.sub{color:var(--muted);max-width:780px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card{padding:23px;border:1px solid var(--line);border-radius:11px;background:linear-gradient(145deg,#16243a,#101a2b)}.num{font-size:10px;color:var(--mint);font-weight:850;letter-spacing:.14em}.card h3{font-size:18px;margin:11px 0 8px}.card p{margin:0;color:var(--muted);font-size:13px}
+.product .value{font-size:28px;font-weight:900;margin:12px 0 0}.product .period{font-size:11px;color:var(--muted)}.product ul{padding-left:17px;color:var(--muted);font-size:12px}.product li{margin:4px 0}.product .btn{margin-top:7px}.riskbox{padding:16px 18px;border:1px solid #665d45;background:#211f1a;border-radius:9px;color:#d7c9a8;font-size:11px;margin-top:18px}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.feature{display:grid;grid-template-columns:34px 1fr;gap:12px;margin:16px 0}.icon{width:33px;height:33px;border:1px solid #68dfcf55;border-radius:8px;color:var(--mint);display:grid;place-items:center}.feature b{display:block;font-size:13px}.feature span{font-size:12px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.step{padding:19px;border:1px solid var(--line);border-radius:9px;background:#111d30;min-height:155px}.step b{font-size:10px;color:var(--mint);letter-spacing:.1em}.step h3{font-size:15px;margin:15px 0 5px}.step p{font-size:11px;color:var(--muted);margin:0}
+.callout{padding:24px;border:1px solid #425b79;border-radius:11px;background:linear-gradient(120deg,#192d44,#121d30);margin-top:20px}.callout strong{color:var(--mint)}
+.faq details{padding:15px 0;border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font-weight:750;font-size:13px}.faq p{font-size:12px;color:var(--muted);max-width:850px}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:30px;border:1px solid #47627e;border-radius:12px;background:radial-gradient(ellipse at 90% 0,#68dfcf1c,transparent 45%),#142238}.cta h2{max-width:680px}
+.partnerBox{display:grid;grid-template-columns:1fr 1fr;gap:16px}.partnerCard{padding:25px;border:1px solid var(--line);border-radius:11px;background:#111c2e}.partnerCard h3{margin:8px 0}.partnerCard p{color:var(--muted);font-size:13px}
+.contact{display:grid;grid-template-columns:1fr .85fr;gap:40px}.contactCard{padding:25px;border:1px solid var(--line);border-radius:11px;background:var(--panel)}.contactCard p{color:var(--muted);font-size:13px}.contactCard a:not(.btn){color:var(--blue)}
+.disclosure{padding:22px 0 26px;color:#8493a8;font-size:10px;border-top:1px solid var(--line)}footer{padding:27px 0;border-top:1px solid var(--line);font-size:10px;color:#8998ad}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:900px){.navlinks{display:none}.heroGrid,.split,.contact{grid-template-columns:1fr;gap:32px}.grid3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.wrap{width:calc(100% - 30px)}.nav{min-height:64px}.nav .btn{padding:0 10px;font-size:9px}.hero{padding:66px 0 48px}.heroArt{min-height:270px}section{padding:62px 0}.stats{grid-template-columns:1fr 1fr}.grid3,.grid2,.steps,.partnerBox{grid-template-columns:1fr}.step{min-height:0}.cta{align-items:flex-start;flex-direction:column;padding:23px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">AI TRADING<small>ПРОДУКТ TDP RESEARCH</small></a>
+<nav class="navlinks"><a href="#products">Продукты</a><a href="#technology">Как работает</a><a href="#service">Сервис</a><a href="#partners">Партнёрам</a><a href="#faq">Помощь</a></nav>
+<a class="btn outline" href="https://t.me/TDP_research_contacts" target="_blank" rel="noopener">Стать партнёром</a>
+</div></header>
+<main id="top">
+<!-- 1. HERO / PRODUCT PROMISE -->
+<section class="hero"><div class="wrap heroGrid"><div>
+<div class="eyebrow">Системные торговые решения · XAUUSD</div>
+<h1><span class="grad">AI Trading</span><br>Технологии для работы с рынком</h1>
+<p class="lead">Портфельные торговые решения TDP Research с исторической статистикой, аналитическими отчётами и возможностью изучить профиль риска до принятия решения.</p>
+<div class="actions"><a class="btn primary" href="#products">Выбрать решение</a><a class="btn outline" href="#technology">Как это работает</a></div>
+<p class="tiny">Изучите продукт, исторические данные и риски. Не обещаем гарантированную доходность.</p>
+</div><div class="heroArt"><div class="orb">AI</div><span class="artTag t1">ИСТОРИЧЕСКИЕ ДАННЫЕ</span><span class="artTag t2">ПОРТФЕЛЬ XAUUSD</span><span class="artTag t3">АНАЛИЗ РИСКА</span></div></div></section>
+
+<!-- 2. PRODUCT ECOSYSTEM / OVERVIEW -->
+<div class="stats">
+<div class="stat"><strong>3</strong><span>портфельные конфигурации</span></div>
+<div class="stat"><strong>XAUUSD</strong><span>основной рынок решений</span></div>
+<div class="stat"><strong>19 мес.</strong><span>самый длинный из представленных периодов</span></div>
+<div class="stat"><strong>3 отчёта</strong><span>для самостоятельного изучения</span></div>
+</div>
+
+<!-- 3. PRODUCT CATALOG -->
+<section id="products"><div class="wrap"><div class="head"><div class="eyebrow">Продукты TDP Research</div><h2>Выберите торговое решение под интересующий вас профиль.</h2><p class="sub">Три опубликованные конфигурации для рынка золота. Изучайте доходность только вместе с периодом, просадкой, количеством сделок и особенностями отчёта.</p></div>
+<div class="grid3">
+<article class="card product"><div class="num">01 · ОТДЕЛЬНАЯ СТРАТЕГИЯ</div><h3>Orpheus</h3><div class="value">+40,9%</div><div class="period">Исторический результат · 19 месяцев</div><ul><li>Период: 30.03.2025–28.10.2026</li><li>Стартовый депозит: $10 000</li><li>Макс. просадка: −2,03%</li><li>Profit Factor: 1,67</li><li>1 477 сделок · 66,6% прибыльных</li></ul><a class="btn outline" href="https://t.me/TDP_research_contacts" target="_blank" rel="noopener">Запросить отчёт</a></article>
+<article class="card product"><div class="num">02 · ОТДЕЛЬНАЯ СТРАТЕГИЯ</div><h3>Portfolio A</h3><div class="value">+21,8%</div><div class="period">Исторический результат · 9 месяцев</div><ul><li>Период: 01.01.2026–05.10.2026</li><li>Стартовый депозит: $50 000</li><li>Макс. просадка: −3,72%</li><li>Profit Factor: 2,13</li><li>89 сделок · 64,0% прибыльных</li></ul><a class="btn outline" href="https://t.me/TDP_research_contacts" target="_blank" rel="noopener">Запросить отчёт</a></article>
+<article class="card product"><div class="num">03 · КОМБИНИРОВАННЫЙ ПОРТФЕЛЬ</div><h3>Portfolio A + Orpheus</h3><div class="value">+46,7%</div><div class="period">Исторический результат · 10 месяцев</div><ul><li>Период: 02.01.2026–28.10.2026</li><li>Стартовый депозит: $50 000</li><li>Макс. просадка: −4,67%</li><li>Profit Factor: 1,82</li><li>897 сделок · 65,9% прибыльных</li></ul><a class="btn outline" href="https://t.me/TDP_research_contacts" target="_blank" rel="noopener">Запросить отчёт</a></article>
+</div>
+<div class="riskbox"><b>Важно:</b> показатели взяты из опубликованных исторических отчётов TDP Research. Периоды и стартовые депозиты различаются; результаты не являются прямым сравнением и не гарантируют будущую доходность. В отчёте Orpheus максимальная просадка на дату окончания отчёта ещё не была восстановлена.</div>
+</div></section>
+
+<!-- 4. TECHNOLOGY EXPLANATION -->
+<section class="alt" id="technology"><div class="wrap split"><div><div class="eyebrow">Как устроен продукт</div><h2>Не одна цифра доходности, а целая картина торговой системы.</h2><p class="sub">TDP Research представляет портфельные решения и помогает получить материалы для изучения. Важны не только итоговые показатели, но и то, каким путём они были получены.</p></div><div>
+<div class="feature"><div class="icon">01</div><div><b>История торгов</b><span>Период наблюдения, динамика баланса и распределение результатов.</span></div></div>
+<div class="feature"><div class="icon">02</div><div><b>Показатели риска</b><span>Максимальная просадка и информация о восстановлении.</span></div></div>
+<div class="feature"><div class="icon">03</div><div><b>Качество сделок</b><span>Profit Factor, количество операций, доля прибыльных сделок и средние значения.</span></div></div>
+<div class="feature"><div class="icon">04</div><div><b>Сравнение конфигураций</b><span>Отдельные решения и комбинированный портфель с раскрытием различий.</span></div></div>
+</div></div></section>
+
+<!-- 5. EVIDENCE / TRANSPARENCY -->
+<section><div class="wrap"><div class="head"><div class="eyebrow">Данные и прозрачность</div><h2>Оцените не рекламное обещание, а подтверждающие материалы.</h2><p class="sub">Полные отчёты TDP Research раскрывают параметры, которые помогают понять характер исторического результата.</p></div>
+<div class="grid3">
+<article class="card"><div class="num">МЕТРИКА 01</div><h3>Максимальная просадка</h3><p>Показывает наибольшее снижение торгового баланса от предыдущего максимума в отчётном периоде.</p></article>
+<article class="card"><div class="num">МЕТРИКА 02</div><h3>Восстановление</h3><p>Помогает увидеть, была ли просадка восстановлена и сколько времени занял возврат.</p></article>
+<article class="card"><div class="num">МЕТРИКА 03</div><h3>Распределение прибыли</h3><p>Месячная динамика, Profit Factor, доля прибыльных сделок и влияние крупнейших операций.</p></article>
+</div>
+<div class="callout"><strong>Роль TDP Research:</strong> представитель и дистрибьютор информационных материалов о портфельных решениях. TDP Research не принимает средства клиентов и не заявляет о самостоятельном управлении ими. Подключение к торговой инфраструктуре и связанные с ней условия необходимо уточнять отдельно.</div>
+</div></section>
+
+<!-- 6. SERVICE / CLIENT CARE -->
+<section class="alt" id="service"><div class="wrap"><div class="head"><div class="eyebrow">Сопровождение клиента</div><h2>Понятный процесс знакомства с продуктом.</h2><p class="sub">До принятия решения клиент должен получить достаточно информации, чтобы разобраться в продукте, технических условиях и рисках.</p></div>
+<div class="grid3">
+<article class="card"><div class="num">МАТЕРИАЛЫ</div><h3>Подробные презентации</h3><p>Исторические отчёты, описание конфигураций и пояснения к ключевым метрикам.</p></article>
+<article class="card"><div class="num">КОММУНИКАЦИЯ</div><h3>Ответы на вопросы</h3><p>Возможность запросить дополнительную информацию и обсудить особенности решений.</p></article>
+<article class="card"><div class="num">СЛЕДУЮЩИЙ ШАГ</div><h3>Обсуждение условий</h3><p>Стоимость, техническое подключение, брокерские условия и состав услуг подтверждаются до оформления.</p></article>
+</div></div></section>
+
+<!-- 7. FAQ -->
+<section id="faq"><div class="wrap"><div class="head"><div class="eyebrow">Помощь и вопросы</div><h2>Что важно знать до подключения.</h2></div><div class="faq">
+<details><summary>Что такое AI Trading от TDP Research?</summary><p>На сайте TDP Research представлены три портфельные конфигурации для рынка XAUUSD: Orpheus, Portfolio A и A + Orpheus. Конкретные технические функции и состав услуги следует изучать в документации соответствующего решения.</p></details>
+<details><summary>Гарантируется ли доходность?</summary><p>Нет. Исторические результаты не гарантируют будущую доходность. Торговля финансовыми инструментами сопряжена с риском потери капитала.</p></details>
+<details><summary>Принимает ли TDP Research деньги клиентов?</summary><p>Нет. TDP Research позиционирует себя как представителя и дистрибьютора информационных материалов о портфельных решениях, а не как управляющую компанию.</p></details>
+<details><summary>Как выбрать подходящую конфигурацию?</summary><p>Необходимо изучить полные отчёты, сравнить периоды, стартовые депозиты, просадки, количество сделок и другие метрики. Итоговая цифра доходности сама по себе недостаточна.</p></details>
+<details><summary>Как происходит подключение и сколько это стоит?</summary><p>Актуальные цены, технические требования, состав продукта, брокерские условия и порядок подключения нужно запросить у TDP Research. Эти условия не следует предполагать по историческим отчётам.</p></details>
+<details><summary>Можно ли рекомендовать продукт знакомым и получать вознаграждение?</summary><p>Если вы пришли по рекомендации партнёра, это не обязывает вас становиться партнёром. Для тех, кто хочет рекомендовать продукт другим, может быть предусмотрена отдельная партнёрская программа. Её условия, критерии начисления и выплаты необходимо запросить в официальной документации.</p></details>
+</div></div></section>
+
+<!-- 8. CUSTOMER JOURNEY / ONBOARDING -->
+<section class="alt"><div class="wrap"><div class="head"><div class="eyebrow">Как начать</div><h2>Четыре шага к знакомству с решением.</h2></div>
+<div class="steps">
+<div class="step"><b>ШАГ 01</b><h3>Выберите стратегию</h3><p>Отметьте, какие из трёх портфельных решений вас заинтересовали.</p></div>
+<div class="step"><b>ШАГ 02</b><h3>Получите отчёт</h3><p>Запросите полную презентацию и исторические данные.</p></div>
+<div class="step"><b>ШАГ 03</b><h3>Уточните условия</h3><p>Обсудите стоимость, технический формат, риски и брокерские условия.</p></div>
+<div class="step"><b>ШАГ 04</b><h3>Примите решение</h3><p>Продолжайте только если продукт и связанные риски вам понятны.</p></div>
+</div></div></section>
+
+<!-- 9. PROMOTIONAL / CONTENT HUB -->
+<section><div class="wrap"><div class="head"><div class="eyebrow">Работа с продуктом</div><h2>Всё начинается с понимания торгового решения.</h2><p class="sub">Изучите конфигурации, сравните исторические параметры и обсудите детали с представителем проекта перед подключением.</p></div>
+<div class="grid3">
+<article class="card"><div class="num">ПРОДУКТ</div><h3>Выберите конфигурацию</h3><p>Orpheus, Portfolio A или комбинированный портфель — ознакомьтесь с доступными историческими данными.</p></article>
+<article class="card"><div class="num">ИНФОРМАЦИЯ</div><h3>Уточните детали</h3><p>Запросите полный отчёт, техническое описание, актуальную стоимость и условия подключения.</p></article>
+<article class="card"><div class="num">ПАРТНЁРСТВО</div><h3>Рекомендуйте продукт</h3><p>Если вы хотите развивать клиентскую сеть, узнайте об официальных условиях партнёрской программы.</p></article>
+</div></div></section>
+
+<!-- 10. REFERRAL / MLM LAYER -->
+<section class="alt" id="partners"><div class="wrap"><div class="head"><div class="eyebrow">Партнёрские рекомендации</div><h2>Продукт можно не только изучать, но и рекомендовать.</h2><p class="sub">В основе сайта — клиентский продукт. Партнёрская модель дополняет его: люди, которые знакомят аудиторию с решениями TDP Research, могут участвовать в распространении продукта по официальным правилам программы.</p></div>
+<div class="partnerBox">
+<div class="partnerCard"><div class="num">ДЛЯ ПОКУПАТЕЛЯ</div><h3>Вы покупаете продукт для себя</h3><p>Изучение и приобретение торгового решения не требует от вас участия в партнёрской программе. Вы можете быть только клиентом.</p></div>
+<div class="partnerCard"><div class="num">ДЛЯ РЕКОМЕНДУЮЩЕГО ПАРТНЁРА</div><h3>Вы делитесь продуктом с другими</h3><p>Если вы хотите рекомендовать решение своей аудитории, запросите условия партнёрской программы: правила регистрации рекомендаций, начислений и выплат.</p></div>
+</div>
+<div class="callout"><strong>Принцип:</strong> вознаграждение должно быть связано с реальным распространением продукта и прозрачными правилами программы. На странице не указаны выдуманные проценты, уровни, квалификации или обещания дохода. Покупка продукта не должна зависеть от вступления в партнёрскую сеть.</div>
+</div></section>
+
+<!-- 11. FINAL CTA -->
+<section id="contact"><div class="wrap contact"><div><div class="eyebrow">Партнёрство</div><h2>Развивайте дистрибуцию AI Trading.</h2><p class="sub">Хотите рекомендовать продукт, работать с клиентами и развивать партнёрское направление? Свяжитесь с командой, чтобы обсудить условия сотрудничества.</p></div>
+<div class="contactCard"><h3>Стать партнёром</h3><p>Получите информацию об условиях партнёрской программы, порядке подключения и инструментах для работы с продуктом.</p><a class="btn primary" href="https://t.me/TDP_research_contacts" target="_blank" rel="noopener">СТАТЬ ПАРТНЁРОМ</a></div></div></section>
+</main>
+<div class="wrap disclosure"><b>Предупреждение о рисках.</b> Торговля финансовыми инструментами, включая инструменты с кредитным плечом, сопряжена с высоким риском и может привести к потере части или всего капитала. Исторические результаты не гарантируют аналогичных результатов в будущем. Информация носит ознакомительный характер и не является индивидуальной инвестиционной рекомендацией, предложением управлять активами или гарантией заработка. TDP Research выступает представителем и дистрибьютором информационных материалов о портфельных решениях и не принимает средства клиентов. Условия подключения, стоимость, технические характеристики и партнёрская программа должны подтверждаться официальными документами.</div>
+<div class="wrap disclosure"><b>Operated by BOOSTRA COMMUNICATIONS • Reg. No. 7867578 • Federal Republic of Nigeria</b></div>
+<footer><div class="wrap foot"><span>© <span id="year"></span> AI Trading · TDP Research</span><span><a href="#top">Наверх ↑</a></span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
